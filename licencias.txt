@@ -1,0 +1,2 @@
+Lector de texto: Tesseract.js y Tesseract OCR, licencia Apache 2.0 (https://github.com/naptha/tesseract.js).
+Valores: ver la seccion de fuentes al pie de la app.
